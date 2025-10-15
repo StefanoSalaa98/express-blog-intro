@@ -7,6 +7,9 @@ const index = express();
 // imposto il numero della porta
 const port = 3000;
 
+// usio il middleware static di express per rendere disponibile i file statici
+index.use(express.static('public'));
+
 // imposto la rotta di index
 index.get("/", (req, res) => {
     res.send('<h1> Server del mio blog </h1>')
